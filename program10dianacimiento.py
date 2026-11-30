@@ -16,17 +16,19 @@ ope5 = dianacimiento + (mesnacimiento * 2) + anyonacimiento + ope1 + ope2 - ope3
 ope6 = ope5 // 7
 ope7 = ope5 - (ope6 * 7)
 
+print("\n╔═══════════════════════════════════╗")
 if ope7 == 0:
-    print("Has nacido un Sábado")
+    print("║  🎉 ¡SÁBADO!                      ║")
 elif ope7 == 1:
-    print("Has nacido un Domingo")
+    print("║  🎉 ¡DOMINGO!                     ║")
 elif ope7 == 2:
-    print("Has nacido un Lunes")
+    print("║  🎉 ¡LUNES!                       ║")
 elif ope7 == 3:
-    print("Has nacido un Martes")
+    print("║  🎉 ¡MARTES!                      ║")
 elif ope7 == 4:
-    print("Has nacido un Miércoles")
+    print("║  🎉 ¡MIÉRCOLES!                   ║")
 elif ope7 == 5:
-    print("Has nacido un Jueves")
+    print("║  🎉 ¡JUEVES!                      ║")
 else:
-    print("Has nacido un Viernes")
+    print("║  🎉 ¡VIERNES!                     ║")
+print("╚═══════════════════════════════════╝\n")
