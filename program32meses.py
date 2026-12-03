@@ -12,4 +12,4 @@ mi_mes = Mes(nombre, temp_min, temp_max)
 
 # 3. Llamamos al método desde el objeto creado
 print(mi_mes.mostrar())
-print(f"Temperatura media: {temperatura_media}°")
+print(f"Temperatura media en {nombre}: {temperatura_media}°")
