@@ -29,7 +29,7 @@ elif opcion == 2:
         print(f"No se encontró ningún empleado con el número {emp_no}.")
 
 elif opcion == 3:
-    dept_no = int(input("Introduzca el número de departamento (DEPT_NO): "))
+    dept_no = int(input("Introduzca el número de departamento (10, 20, 30, 40 o 400): "))
     nuevo_salario = int(input("Introduzca el nuevo salario: "))
     registros = conexion.updateSalarioDepartamento(dept_no, nuevo_salario)
     
